@@ -18,3 +18,10 @@ A hands-on, daily engineering portfolio building production-grade **AI Agents, A
 - **LLMs & SDKs:** Google Gemini (`google-genai`), OpenAI SDK
 - **Orchestration & Memory:** LangGraph, ChromaDB
 - **Validation & UI:** Pydantic, Streamlit, Python `requests` & `dotenv`
+
+
+## 🚀 Week 2: Protocols, Frameworks & Production Deployment
+
+| Day | Project | Key Concepts & Stack |
+| :--- | :--- | :--- |
+| **Day 8** | [Custom MCP Server & Client](./Day8) | **Model Context Protocol (MCP v2)**, `stdio` transport, dynamic tool discovery (`list_tools`), Google Gemini |
